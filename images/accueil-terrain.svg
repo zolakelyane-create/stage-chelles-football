@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <rect width="800" height="520" fill="#2e9e55"/>
+  <g fill="#35ab5e">
+    <rect x="0" y="0" width="100" height="520"/>
+    <rect x="200" y="0" width="100" height="520"/>
+    <rect x="400" y="0" width="100" height="520"/>
+    <rect x="600" y="0" width="100" height="520"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="5">
+    <rect x="40" y="40" width="720" height="440"/>
+    <line x1="400" y1="40" x2="400" y2="480"/>
+    <circle cx="400" cy="260" r="70"/>
+    <rect x="40" y="150" width="120" height="220"/>
+    <rect x="640" y="150" width="120" height="220"/>
+    <rect x="40" y="205" width="45" height="110"/>
+    <rect x="715" y="205" width="45" height="110"/>
+  </g>
+  <circle cx="400" cy="260" r="6" fill="#ffffff"/>
+  <g transform="translate(400 260)">
+    <circle r="34" fill="#ffffff" stroke="#0f2a43" stroke-width="4"/>
+    <polygon points="0,-14 13,-4 8,12 -8,12 -13,-4" fill="#0f2a43"/>
+  </g>
+</svg>
